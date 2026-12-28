@@ -1,0 +1,20 @@
+# Large real satellite data downloads (> 100 MB exceeds GitHub limit)
+# Re-download anytime via real_data/fetch_capella_sample.ps1
+real_data/*.tif
+real_data/*.sig
+real_data/*.pvp
+real_data/*.ntf
+real_data/*.cphd
+
+# MATLAB temporary / autosave / cache files
+*.asv
+*.m~
+*.mex*
+*.slxc
+slprj/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
